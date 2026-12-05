@@ -539,7 +539,8 @@ Future Scope
 
 Screenshots
 
-
+<img width="1919" height="951" alt="Screenshot 2026-12-05 210419" src="https://github.com/user-attachments/assets/e6af000d-0357-45e6-a1a8-9798e6a2727b" />
+<img width="1908" height="950" alt="Screenshot 2026-12-05 210440" src="https://github.com/user-attachments/assets/37fff460-a938-4cc3-83ba-5e54856757d6" />
 
 | Screen | Description |
 |--------|-------------|
