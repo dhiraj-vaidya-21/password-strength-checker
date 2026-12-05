@@ -1,37 +1,23 @@
-# 🔐 Password Strength Checker using Data Structures & Algorithms
+Password Strength Checker using Data Structures & Algorithms
+A complete college-level DSA project** demonstrating real-world application of Data Structures and Algorithms in browser-based password security analysis.
 
-> **A complete college-level DSA project** demonstrating real-world application of Data Structures and Algorithms in browser-based password security analysis.
+Project Title
+Password Strength Checker using Data Structures and Algorithms**
 
----
-
-## 📌 Project Title
-
-**Password Strength Checker using Data Structures and Algorithms**
-
----
-
-## 📖 Introduction
-
+Introduction
 Passwords are the primary defense mechanism for protecting digital accounts and sensitive data. A weak password can be cracked in seconds using brute-force or dictionary attacks, while a strong password can take years to crack. This project implements a **Password Strength Checker** that uses fundamental **Data Structures and Algorithms (DSA)** to analyze passwords and determine their strength.
-
 The project is designed as a college-level DSA academic project that clearly demonstrates how theoretical concepts — Stack, Arrays, Sets, Searching, and Sorting — can be applied to solve a real-world security problem.
 
----
-
-## 🎯 Problem Statement
-
+Problem Statement
 Most users choose weak passwords because they do not receive immediate, detailed feedback about what makes a password strong or weak. Existing password checkers often use simple rule checks without demonstrating the algorithmic concepts behind them.
 
-**This project addresses:**
-- The need for intelligent password analysis
-- The visual demonstration of DSA concepts applied to password checking
-- Providing clear, actionable feedback to improve password strength
-- Educating users about what constitutes a strong password
+This project addresses:
+1.The need for intelligent password analysis
+2.The visual demonstration of DSA concepts applied to password checking
+3.Providing clear, actionable feedback to improve password strength
+4.Educating users about what constitutes a strong password
 
----
-
-## 🏆 Objectives
-
+Objectives
 1. Implement a password strength analyzer using multiple DSA concepts
 2. Demonstrate **String traversal**, **Stack**, **Arrays**, **Hash Set**, **Linear Search**, **Binary Search**, **Bubble Sort**, and **Selection Sort**
 3. Build a modern, interactive web-based interface
@@ -41,108 +27,98 @@ Most users choose weak passwords because they do not receive immediate, detailed
 7. Ensure passwords are never stored, logged, or transmitted
 8. Make the project easy to demonstrate during a college viva
 
----
+Features & Description
 
-## ✨ Features
 
-| Feature | Description |
-|---------|-------------|
-| 🔤 **String Traversal** | Character-by-character analysis of the password |
-| 📦 **Array-based Rules** | Password requirements defined and stored in arrays |
-| 🗄️ **Hash Set Lookup** | O(1) common password detection using JavaScript Set |
-| 📚 **Stack Processing** | LIFO-based repeat and pattern analysis |
-| 🔍 **Linear Search** | Sequential pattern detection inside passwords |
-| 🔎 **Binary Search** | Fast lookup on sorted common-password list |
-| 🔄 **Bubble Sort** | Rules sorted by score contribution |
-| 🔃 **Selection Sort** | Suggestions sorted by priority |
-| 📊 **Live Visualizations** | Real-time display of each DSA operation |
-| ⏱️ **Complexity Analysis** | Time and Space complexity shown live |
-| 💡 **Smart Suggestions** | Prioritized improvement tips |
-| 🛡️ **Privacy-First** | Password never stored or transmitted |
-| 📱 **Responsive Design** | Works on desktop, tablet, and mobile |
+String Traversal Character-by-character analysis of the password
+Array-based Rules Password requirements defined and stored in arrays
+Hash Set Lookup O(1) common password detection using JavaScript Set
+Stack Processing LIFO-based repeat and pattern analysis
+Linear Search Sequential pattern detection inside passwords
+Binary Search Fast lookup on sorted common-password list
+Bubble Sort Rules sorted by score contribution
+Selection Sort Suggestions sorted by priority
+Live Visualizations Real-time display of each DSA operation
+Complexity Analysis Time and Space complexity shown live
+Smart SuggestionsPrioritized improvement tips
+Privacy-First Password never stored or transmitted
+Responsive Design Works on desktop, tablet, and mobile
 
----
+Technologies Used & its Purpose
 
-## 🛠️ Technologies Used
 
-| Technology | Purpose |
-|-----------|---------|
-| **HTML5** | Semantic page structure |
-| **CSS3** | Glassmorphism design, animations, responsive layout |
-| **JavaScript (ES6+)** | All DSA logic, UI control |
-| **Google Fonts** | Inter & JetBrains Mono typography |
-| **No frameworks** | Pure Vanilla JS — no React, Vue, Angular |
-| **No backend** | 100% client-side processing |
-| **No database** | No data persistence of any kind |
+HTML5 Semantic page structure
+CSS3 Glassmorphism design, animations, responsive layout
+JavaScript (ES6+) All DSA logic, UI control
+Google Fonts Inter & JetBrains Mono typography
+No frameworks Pure Vanilla JS — no React, Vue, Angular
+No backend 100% client-side processing
+No database No data persistence of any kind
 
----
+DSA Concepts Used
 
-## 🧠 DSA Concepts Used
+Strings
+Password is treated as a character string
+Traversed character-by-character using a `for` loop
+Each character classified as: uppercase, lowercase, digit, special, space
+A frequency map (hash map) built to count occurrences
+Time Complexity: O(n) where n = password length
+Space Complexity: O(k) where k = number of unique characters
 
-### 1. Strings
-- Password is treated as a **character string**
-- Traversed **character-by-character** using a `for` loop
-- Each character classified as: uppercase, lowercase, digit, special, space
-- A **frequency map** (hash map) built to count occurrences
-- **Time Complexity:** O(n) where n = password length
-- **Space Complexity:** O(k) where k = number of unique characters
+Arrays
+`PASSWORD_RULES` — Array of rule objects with name, description, maxScore
+`COMMON_PASSWORDS_SORTED` — Sorted array for Binary Search
+`WEAK_PATTERNS` — Array of patterns for Linear Search
+`SEQUENTIAL_PATTERNS` — Array of keyboard sequences
+Evaluation results stored as arrays, then sorted
+Access Complexity: O(1) Search Complexity: O(n)
 
-### 2. Arrays
-- `PASSWORD_RULES` — Array of rule objects with name, description, maxScore
-- `COMMON_PASSWORDS_SORTED` — Sorted array for Binary Search
-- `WEAK_PATTERNS` — Array of patterns for Linear Search
-- `SEQUENTIAL_PATTERNS` — Array of keyboard sequences
-- Evaluation results stored as arrays, then sorted
-- **Access Complexity:** O(1) | **Search Complexity:** O(n)
+Hash Set (Hashing)
+JavaScript `Set` used as a hash table
+Provides O(1) average common-password lookup
+Internally uses hashing to store unique values
+Demonstrates the difference between O(n) linear lookup vs O(1) hash lookup
+Time Complexity: O(1) average Space Complexity: O(m) where m = list size
 
-### 3. Hash Set (Hashing)
-- JavaScript `Set` used as a **hash table**
-- Provides **O(1) average** common-password lookup
-- Internally uses hashing to store unique values
-- Demonstrates the difference between O(n) linear lookup vs O(1) hash lookup
-- **Time Complexity:** O(1) average | **Space Complexity:** O(m) where m = list size
+Stack (LIFO — Last In First Out)
+Custom `Stack` class implemented from scratch
+`push(item)` — Add character to top: O(1)
+`pop()` — Remove from top: O(1)
+`peek()` — View top without removing: O(1)
+`isEmpty()` — Check if empty: O(1)
+Use case: Detect maximum repeat-character runs (e.g., "aaa", "111")
+Each character pushed onto stack; peek() compared with current char to detect runs
+Time Complexity:** O(1) per operation Space Complexity: O(n)
 
-### 4. Stack (LIFO — Last In First Out)
-- Custom `Stack` class implemented from scratch
-- `push(item)` — Add character to top: O(1)
-- `pop()` — Remove from top: O(1)
-- `peek()` — View top without removing: O(1)
-- `isEmpty()` — Check if empty: O(1)
-- **Use case:** Detect maximum repeat-character runs (e.g., "aaa", "111")
-- Each character pushed onto stack; peek() compared with current char to detect runs
-- **Time Complexity:** O(1) per operation | **Space Complexity:** O(n)
+Linear Search
+Manually implemented (no built-in methods)
+Searches for weak sub-patterns inside the password string
+Scans each character sequentially until pattern found or end reached
+Used for: sequential patterns (abc, 123, qwerty) and common sub-strings
+Time Complexity: O(n × m × p) — n=password length, m=pattern length, p=patterns
+Space Complexity: O(1) extra space
 
-### 5. Linear Search
-- Manually implemented (no built-in methods)
-- Searches for weak sub-patterns inside the password string
-- Scans each character sequentially until pattern found or end reached
-- Used for: sequential patterns (abc, 123, qwerty) and common sub-strings
-- **Time Complexity:** O(n × m × p) — n=password length, m=pattern length, p=patterns
-- **Space Complexity:** O(1) extra space
+Binary Search
+Manually implemented on a **sorted** common-password array
+Halves the search space at each step — much faster than linear search
+Requires sorted input (array pre-sorted alphabetically)
+Shows step-by-step comparison process in visualization
+Time Complexity: O(log n) Space Complexity: O(1)
 
-### 6. Binary Search
-- Manually implemented on a **sorted** common-password array
-- Halves the search space at each step — much faster than linear search
-- Requires sorted input (array pre-sorted alphabetically)
-- Shows step-by-step comparison process in visualization
-- **Time Complexity:** O(log n) | **Space Complexity:** O(1)
+Bubble Sort
+Manually implemented with optimization (early termination)
+Sorts password rules by their score contribution (descending)
+Each pass "bubbles" the highest-scoring unplaced rule to its correct position
+Tracks number of swaps and passes for visualization
+Time Complexity: O(n²) worst/average O(n) best Space Complexity: O(1)
 
-### 7. Bubble Sort
-- Manually implemented with optimization (early termination)
-- Sorts password rules by their score contribution (descending)
-- Each pass "bubbles" the highest-scoring unplaced rule to its correct position
-- Tracks number of swaps and passes for visualization
-- **Time Complexity:** O(n²) worst/average | O(n) best | **Space Complexity:** O(1)
+Selection Sort
+Manually implemented without built-in sort()
+Sorts improvement suggestions by priority level (descending)
+In each iteration, finds the highest-priority suggestion and places it
+Time Complexity: O(n²) all cases Space Complexity: O(1)
 
-### 8. Selection Sort
-- Manually implemented without built-in sort()
-- Sorts improvement suggestions by priority level (descending)
-- In each iteration, finds the highest-priority suggestion and places it
-- **Time Complexity:** O(n²) all cases | **Space Complexity:** O(1)
-
----
-
-## 📁 Project Structure
+Project Structure
 
 ```
 password-strength-checker/
@@ -160,9 +136,7 @@ password-strength-checker/
 └── README.md               ← This file (complete documentation)
 ```
 
----
-
-## ⚙️ Password Strength Algorithm
+Password Strength Algorithm
 
 ```
 FUNCTION analyzePassword(password):
@@ -214,9 +188,7 @@ FUNCTION analyzePassword(password):
   RETURN {score, strength, sortedRules, sortedSuggestions, ...}
 ```
 
----
-
-## 📋 Step-by-Step Working
+Step-by-Step Working
 
 1. **User types a password** → `input` event fires
 2. **String traversal** → Each character visited O(n), types counted, frequency map built
@@ -231,9 +203,7 @@ FUNCTION analyzePassword(password):
 11. **Score calculation** → Total score normalized to /10
 12. **UI update** → Strength bar, checklist, suggestions, visualizations all updated
 
----
-
-## 📊 Flowchart
+Flowchart
 
 ```
          START
@@ -295,11 +265,9 @@ FUNCTION analyzePassword(password):
           END
 ```
 
----
+Pseudocode
 
-## 📐 Pseudocode
-
-### Stack Class
+Stack Class
 ```
 CLASS Stack:
   items = []
@@ -322,7 +290,7 @@ CLASS Stack:
     RETURN size == 0
 ```
 
-### Binary Search
+Binary Search
 ```
 FUNCTION binarySearch(sortedArray, target):
   low = 0
@@ -340,7 +308,7 @@ FUNCTION binarySearch(sortedArray, target):
   RETURN {found: false, index: -1}
 ```
 
-### Bubble Sort
+Bubble Sort
 ```
 FUNCTION bubbleSort(array, key):
   n = length(array)
@@ -356,7 +324,7 @@ FUNCTION bubbleSort(array, key):
   RETURN array
 ```
 
-### Selection Sort
+Selection Sort
 ```
 FUNCTION selectionSort(array, key):
   n = length(array)
@@ -371,9 +339,7 @@ FUNCTION selectionSort(array, key):
   RETURN array
 ```
 
----
-
-## ⏱️ Time Complexity Summary
+Time Complexity Summary
 
 | Operation | Algorithm | Best Case | Average Case | Worst Case |
 |-----------|-----------|-----------|--------------|------------|
@@ -388,11 +354,9 @@ FUNCTION selectionSort(array, key):
 
 *Hash collisions (rare)
 
-**Where:** n = password length, m = pattern length, p = number of patterns, r = number of rules, s = number of suggestions
+Where: n = password length, m = pattern length, p = number of patterns, r = number of rules, s = number of suggestions
 
----
-
-## 📦 Space Complexity Summary
+Space Complexity Summary
 
 | Data Structure | Space Used | Notes |
 |---------------|-----------|-------|
@@ -404,9 +368,7 @@ FUNCTION selectionSort(array, key):
 | Suggestions Array | O(s) | s ≤ 10 suggestions (bounded) |
 | **Total Extra Space** | **O(n + m)** | Dominated by Stack + Set |
 
----
-
-## ✅ Password Analysis Rules
+Password Analysis Rules
 
 | # | Rule | Max Score | Notes |
 |---|------|-----------|-------|
@@ -423,11 +385,9 @@ FUNCTION selectionSort(array, key):
 | 11 | High Char Variety | 1 | 3+ types used |
 | 12 | No Spaces | 0 | Informational |
 
-**Total Max Score: 13 (normalized to 10)**
+Total Max Score: 13 (normalized to 10)
 
----
-
-## 🎯 Strength Levels
+Strength Levels
 
 | Level | Score | Color | Description |
 |-------|-------|-------|-------------|
@@ -437,129 +397,118 @@ FUNCTION selectionSort(array, key):
 | Strong | 7–8 | 🟢 Green | Good password |
 | Very Strong | 9–10 | 🔵 Cyan | Excellent password |
 
----
+Test Cases
 
-## 🧪 Test Cases
+Test 1: `123456`
+Characteristics: Only digits, sequential, very common
+Problems: Common password (Set hit), sequential (123, 234, 345, 456), no uppercase, no lowercase, no special char, short (6 chars)
+Score: 1/10
+Strength: Very Weak
+Suggestion: Change immediately — this is the #1 most common password
 
-### Test 1: `123456`
-- **Characteristics:** Only digits, sequential, very common
-- **Problems:** Common password (Set hit), sequential (123, 234, 345, 456), no uppercase, no lowercase, no special char, short (6 chars)
-- **Score:** 1/10
-- **Strength:** Very Weak
-- **Suggestion:** Change immediately — this is the #1 most common password
+Test 2: `password`
+Characteristics: Only lowercase, common word
+Problems: Common password, no uppercase, no digit, no special, short
+Score: 2/10
+Strength: Very Weak
+Suggestion: Change immediately
 
-### Test 2: `password`
-- **Characteristics:** Only lowercase, common word
-- **Problems:** Common password, no uppercase, no digit, no special, short
-- **Score:** 2/10
-- **Strength:** Very Weak
-- **Suggestion:** Change immediately
+Test 3: `Password123`
+Characteristics: Mixed case + digits, no special chars
+Problems: No special character, length borderline, common pattern
+Score: 5/10
+Strength: Medium
+Suggestion: Add at least one special character
 
-### Test 3: `Password123`
-- **Characteristics:** Mixed case + digits, no special chars
-- **Problems:** No special character, length borderline, common pattern
-- **Score:** 5/10
-- **Strength:** Medium
-- **Suggestion:** Add at least one special character
+Test 4: `Password@123`
+Characteristics: Upper + lower + digit + special, 12 chars
+Problems: Minor — contains common sub-word "password"
+Score: 7/10
+Strength: Strong
+Suggestion: Consider making it less predictable
 
-### Test 4: `Password@123`
-- **Characteristics:** Upper + lower + digit + special, 12 chars
-- **Problems:** Minor — contains common sub-word "password"
-- **Score:** 7/10
-- **Strength:** Strong
-- **Suggestion:** Consider making it less predictable
+Test 5: `P@ssw0rd!2026`
+Characteristics: All 4 types, 14 chars, good variety
+Problems: Contains "passw0rd" (leet-speak of common password detected in linear search)
+Score: 7/10
+Strength: Strong
+Suggestion: Avoid password-like base words
 
-### Test 5: `P@ssw0rd!2026`
-- **Characteristics:** All 4 types, 14 chars, good variety
-- **Problems:** Contains "passw0rd" (leet-speak of common password detected in linear search)
-- **Score:** 7/10
-- **Strength:** Strong
-- **Suggestion:** Avoid password-like base words
+Test 6: `abcdef`
+Characteristics: Only lowercase, sequential
+Problems: Sequential (abc, bcd, cde, def), no variety, short
+Score: 1/10
+Strength: Very Weak
+Suggestion: Completely change approach
 
-### Test 6: `abcdef`
-- **Characteristics:** Only lowercase, sequential
-- **Problems:** Sequential (abc, bcd, cde, def), no variety, short
-- **Score:** 1/10
-- **Strength:** Very Weak
-- **Suggestion:** Completely change approach
+Test 7: `AAAAAAAA`
+Characteristics: Single repeated character
+Problems: Stack detects repeat run of 8, no lowercase/digit/special, common
+Score: 1/10
+Strength: Very Weak
+Suggestion: Never repeat the same character
 
-### Test 7: `AAAAAAAA`
-- **Characteristics:** Single repeated character
-- **Problems:** Stack detects repeat run of 8, no lowercase/digit/special, common
-- **Score:** 1/10
-- **Strength:** Very Weak
-- **Suggestion:** Never repeat the same character
+Test 8: `Aa1!`
+Characteristics: All 4 types but very short
+Problems: Length only 4 (fails all length checks)
+Score: 4/10
+Strength: Weak
+Suggestion: Extend to at least 12 characters
 
-### Test 8: `Aa1!`
-- **Characteristics:** All 4 types but very short
-- **Problems:** Length only 4 (fails all length checks)
-- **Score:** 4/10
-- **Strength:** Weak
-- **Suggestion:** Extend to at least 12 characters
+Test 9: `Qwerty123`
+Characteristics: Keyboard pattern + digits
+Problems: Sequential keyboard pattern "qwerty", no special char
+Score: 4/10
+Strength: Weak
+Suggestion: Avoid keyboard patterns
 
-### Test 9: `Qwerty123`
-- **Characteristics:** Keyboard pattern + digits
-- **Problems:** Sequential keyboard pattern "qwerty", no special char
-- **Score:** 4/10
-- **Strength:** Weak
-- **Suggestion:** Avoid keyboard patterns
+Test 10: `A_long_and_complex_password@2026`
+Characteristics: 32 chars, all types, long
+Problems: Contains "password" sub-string (linear search catch), otherwise very strong
+Score: 8/10
+Strength: Strong
+Suggestion: Replace "password" word in the middle
 
-### Test 10: `A_long_and_complex_password@2026`
-- **Characteristics:** 32 chars, all types, long
-- **Problems:** Contains "password" sub-string (linear search catch), otherwise very strong
-- **Score:** 8/10
-- **Strength:** Strong
-- **Suggestion:** Replace "password" word in the middle
+Security Requirements
+Important: This project follows strict security best practices:
 
----
+Password processed **only in the browser** (client-side JavaScript)
+Password is **never stored** in localStorage, sessionStorage, or cookies
+Password is **never transmitted** over network (no fetch, no XHR)
+Password is **never logged** to the browser console
+Password is displayed as `***HIDDEN***` in all analysis output objects
+The `autocomplete="new-password"` attribute prevents browser from saving
+No backend server, no API endpoints, no database
 
-## 🔒 Security Requirements
-
-> **Important:** This project follows strict security best practices:
-
-- ✅ Password processed **only in the browser** (client-side JavaScript)
-- ✅ Password is **never stored** in localStorage, sessionStorage, or cookies
-- ✅ Password is **never transmitted** over network (no fetch, no XHR)
-- ✅ Password is **never logged** to the browser console
-- ✅ Password is displayed as `***HIDDEN***` in all analysis output objects
-- ✅ The `autocomplete="new-password"` attribute prevents browser from saving
-- ✅ No backend server, no API endpoints, no database
-
----
-
-## ▶️ How to Run
-
-### Method 1: Direct File Open
+How to Run
+Method 1: Direct File Open
 1. Download / clone the project
 2. Open `index.html` in any modern browser
 3. No installation, no server required
 
-### Method 2: Using VS Code Live Server
+Method 2: Using VS Code Live Server
 1. Install the "Live Server" extension in VS Code
 2. Open the project folder in VS Code
 3. Right-click `index.html` → **Open with Live Server**
 
-### Method 3: Using Python HTTP Server
+Method 3: Using Python HTTP Server
 ```bash
 cd password-strength-checker
 python -m http.server 3000
 # Then open http://localhost:3000
 ```
 
-### Method 4: Using Node.js
+Method 4: Using Node.js
 ```bash
 npx serve .
 # or
 npx http-server .
 ```
 
-### Browser Compatibility
+Browser Compatibility
 Works in: Chrome 80+, Firefox 75+, Edge 80+, Safari 14+
 
----
-
-## 🌟 Advantages
-
+Advantages
 1. **Educational Value** — Visually demonstrates DSA concepts in action
 2. **Real-World Application** — Solves an actual security problem
 3. **Privacy First** — Zero data collection or transmission
@@ -569,10 +518,7 @@ Works in: Chrome 80+, Firefox 75+, Edge 80+, Safari 14+
 7. **Accessible** — ARIA labels, semantic HTML, keyboard navigation
 8. **Easy to Explain** — Simple, well-commented, modular code
 
----
-
-## ⚠️ Limitations
-
+Limitations
 1. **Client-side only** — Cannot check against real breach databases (like HaveIBeenPwned)
 2. **Local common list** — Only 65 common passwords; real tools check millions
 3. **No entropy calculation** — Formal entropy-based strength not implemented
@@ -581,10 +527,7 @@ Works in: Chrome 80+, Firefox 75+, Edge 80+, Safari 14+
 6. **Pattern library limited** — Sequential pattern list is not exhaustive
 7. **Not a security tool** — This is an educational/academic project
 
----
-
-## 🚀 Future Scope
-
+Future Scope
 1. **HaveIBeenPwned API Integration** — Check against 10+ billion breached passwords
 2. **Entropy Calculation** — Mathematical password entropy (bits of randomness)
 3. **Password Generator** — Generate strong random passwords
@@ -594,11 +537,9 @@ Works in: Chrome 80+, Firefox 75+, Edge 80+, Safari 14+
 7. **Zxcvbn Integration** — Industry-standard password strength estimator
 8. **PWA (Progressive Web App)** — Installable, offline-capable app
 
----
+Screenshots
 
-## 📸 Screenshots
 
-*(Run the project and take screenshots to add here)*
 
 | Screen | Description |
 |--------|-------------|
@@ -610,16 +551,10 @@ Works in: Chrome 80+, Firefox 75+, Edge 80+, Safari 14+
 
 
 
-## 👨‍💻 About the Developer
-
+About the Developer
 This project was developed as a **college-level DSA academic project** to demonstrate the practical application of Data Structures and Algorithms in a real-world security context.
 
----
-
-## 📄 License
-
+License
 This project is open-source for educational purposes. Feel free to use, modify, and share.
-
----
 
 *"The best passwords are long, random, and unique to each account. Use a password manager."*
